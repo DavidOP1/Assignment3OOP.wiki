@@ -12,6 +12,7 @@ File:
 2.Save - that button will save the current graph with all the changes that you have done
 
 3.Load - that button will load a graph from a json file (you can do that how many times you want)
+
 Edit:
 
 1.Disconnect nodes - that button will remove any edge you want, by entering the src node and the dest node.
